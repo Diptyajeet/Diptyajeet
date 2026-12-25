@@ -31,6 +31,6 @@ I'm a **full-stack developer** and a **CS undergrad (AI & ML)** from Kolkata who
 ## GitHub stats
 
 <p>
-  <img height="150" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diptyajeet&layout=compact&langs_count=6&hide_border=true&disable_animations=true&bg_color=00000000&title_color=2aa889&icon_color=2aa889&text_color=3f8784">
-  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Diptyajeet&show_icons=true&hide=stars,issues,contribs&line_height=40&card_width=420&hide_border=true&disable_animations=true&bg_color=00000000&title_color=2aa889&icon_color=2aa889&ring_color=2aa889&text_color=3f8784">
+  <img height="150" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diptyajeet&layout=compact&cache_seconds=172800&langs_count=6&hide_border=true&disable_animations=true&bg_color=00000000&title_color=2aa889&icon_color=2aa889&text_color=3f8784">
+  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Diptyajeet&show_icons=true&cache_seconds=43200&hide=stars,issues,contribs&line_height=40&card_width=420&hide_border=true&disable_animations=true&bg_color=00000000&title_color=2aa889&icon_color=2aa889&ring_color=2aa889&text_color=3f8784">
 </p>
